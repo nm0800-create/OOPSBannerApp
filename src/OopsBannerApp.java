@@ -9,6 +9,20 @@
 */
 public class OopsBannerApp {
     public static void main(String[] args) {
-        System.out.println("00PS");
+        // The array can be declared inside the method
+        String[] banner = {
+            String.join("", " ** ", "** ", "  ** ", " *** "),
+            String.join("", "* * ", "* * ", "* * ", "* * "),
+            String.join("", "* * ", "* * ", "* * ", "* "),
+            String.join("", "* * ", "* * ", "** ", " *** "),
+            String.join("", "* * ", "* * ", "* ", "      * "),
+            String.join("", "* * ", "* * ", "* ", "* * "),
+            String.join("", " ** ", "** ", "* ", "   *** ")
+        };
+
+        // The loop must be inside a method
+        for (String line : banner) { 
+            System.out.println(line);
+        }
     }
 }
